@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+	<link rel="stylesheet" href="./css/style.css">
+	<style>
+		#jianjie{
+			height: 1000px;
+		}
+		.category {
+			width: 46%;
+			float: left;
+			margin: 2%;
+			background: rgba(167, 166, 166, 0.2);
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+			border-radius: 8px;
+			text-align: center;
+		}
+
+		.category img {
+			width: 150px;
+			height: 150px;
+			border-radius: 8px;
+		}
+
+		.category h3 {
+			margin-top: 10px;
+		}
+
+		.category p {
+			margin: 10px 0;
+			font-size: 14px;
+			padding:10px 30px;
+			height: 40px;
+			color: white;
+		}
+	</style>
+</head>
+
+<body>
+	<div id="bigbox">
+		<div id="banner">
+			<img src="images/banner图.png" alt="">
+		</div>
+
+		<div id="nav">
+            <ul>
+                <li>
+                    <a href="./index.html">首页</a>
+                </li>
+                <li>
+                    <a href="./matter.html">历史沿革</a>
+                </li>
+                <li>
+                    <a href="./material.html" class="active">分类</a>
+                </li>
+                <li>
+                    <a href="./zhizuo.html">制作流程</a>
+                </li>
+                <li>
+                    <a href="./tedian.html">脸谱特点</a>
+                </li>
+                <li>
+                    <a href="./photo.html">脸谱色彩</a>
+                </li>
+                <li>
+                    <a href="./movies.html">相关视频</a>
+                </li>
+                <li>
+                    <a href="./msg.html">留言评价</a>
+                </li>
+            </ul>
+        </div>
+		<div id="jianjie">
+			<h4>角色分类</h4>
+			<div class="container">
+				<div class="category">
+					<a href="j1.html"><img src="./images/l1.png" alt="整脸示例"></a>
+					<h3>整脸</h3>
+					<p>整脸是最原始的脸谱形式，以一种颜色为主色，略加润饰，表现人物肤色和面部纹理。</p>
+				</div>
+				<div class="category">
+					<a href="j2.html"><img src="./images/l2.png" alt="整脸示例"></a>
+					<h3>三块瓦脸</h3>
+					<p>三块瓦脸又称“三花脸”，以一种颜色作底色，用黑色勾画眉、眼、鼻三窝，分割成脑门、左右脸颊三块主色面。</p>
+				</div>
+				<div class="category right">
+					<a href=""><img src="./images/l3.png" alt="整脸示例"></a>
+					<h3>十字门脸</h3>
+					<p>十字门脸从额顶到鼻尖画一通天立柱纹，两眼窝之间以横线相连，表现人物威武、凶猛。</p>
+				</div>
+				<div class="category right">
+					<img src="./images/l4.png" alt="六分脸示例">
+					<h3>六分脸</h3>
+					<p>六分脸特点是将脑门的主色缩为一个色条，夸大眉形，白眉形占十分之四，主色占十分之六。</p>
+				</div>
+				<div class="category">
+					<img src="./images/l5.png" alt="碎花脸示例">
+					<h3>碎花脸</h3>
+					<p>碎花脸由花三块瓦脸演变而来，色彩丰富，构图复杂，主色与花纹交织，表现人物性格的多面性。</p>
+				</div>
+				
+				<div class="category right">
+					<img src="./images/l6.png" alt="象形脸示例">
+					<h3>象形脸</h3>
+					<p>象形脸以动物或物象为图案，如孙悟空的猴脸，通过夸张和变形表现人物的特殊身份或神通。</p>
+				</div>
+			</div>
+		</div>
+		<footer>
+            版权©京剧脸谱
+        </footer>
+	</div>
+	<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7716056058188021803',
+	  islframe:false
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E',
+      onRefreshToken: function () {
+        return 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E'
+      }
+    }
+  });
+</script>
+</body>
+
+</html>

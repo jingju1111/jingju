@@ -1,0 +1,117 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .feature,
+        .popularity {
+            margin-bottom: 40px;
+        }
+
+        .feature h2,
+        .popularity h2 {
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .feature-image,
+        .popularity-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        .popularity p {
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="bigbox">
+        <div id="banner">
+            <img src="images/banner图.png" alt="">
+        </div>
+        <div id="nav">
+            <ul>
+                <li>
+                    <a href="./index.html">首页</a>
+                </li>
+                <li>
+                    <a href="./matter.html">历史沿革</a>
+                </li>
+                <li>
+                    <a href="./material.html">分类</a>
+                </li>
+                <li>
+                    <a href="./zhizuo.html">制作流程</a>
+                </li>
+                <li>
+                    <a href="./tedian.html" class="active">脸谱特点</a>
+                </li>
+                <li>
+                    <a href="./photo.html">脸谱色彩</a>
+                </li>
+                <li>
+                    <a href="./movies.html">相关视频</a>
+                </li>
+                <li>
+                    <a href="./msg.html">留言评价</a>
+                </li>
+            </ul>
+        </div>
+        <div id="jianjie">
+
+            <h4 style="margin-bottom: 40px;">图片集</h4>
+            <section class="feature">
+                <h2>一、美与丑的矛盾统一</h2>
+                <img src="./images/ban1.png" alt="" class="feature-image">
+                <p>京剧脸谱通过色彩的对比和图案的设计，巧妙地展现了美与丑的矛盾统一。这种独特的艺术手法，让观众在欣赏京剧的同时，也能深刻感受到脸谱所蕴含的美学价值。</p>
+            </section>
+            <section class="feature">
+                <h2>二、与角色的性格关系密切</h2>
+                <img src="./images/ban2.png" alt="" class="feature-image">
+                <p>京剧脸谱的图案和色彩与角色的性格特征紧密相连。通过脸谱，观众可以直观地了解角色的性格特点和情感状态，从而更加深入地理解剧情和人物。</p>
+            </section>
+            <section class="feature">
+                <h2>三、其图案是程式化的</h2>
+                <img src="./images/ban3.png" alt="" class="feature-image">
+                <p>京剧脸谱的图案设计具有高度的程式化特点。每一种脸谱都有其固定的图案和色彩搭配，这些图案和色彩不仅具有象征意义，还承载着丰富的文化内涵和历史传承。</p>
+            </section>
+            <section class="popularity">
+                <h2>脸谱的广泛流行与应用</h2>
+                <p>中国京剧脸谱艺术深受戏曲爱好者的喜爱，其影响力已经远远超出了舞台的范围。在大型建筑物、商品包装、瓷器以及人们穿的衣服上，都能看到风格迥异的脸谱形象。这充分说明了脸谱艺术在人们心目中的重要地位，以及它强大的生命力。
+                </p>
+                <img src="./images/ban4.png" alt="" class="popularity-image">
+            </section>
+        </div>
+        <footer>
+            版权©京剧脸谱
+        </footer>
+    </div>
+	<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7716056058188021803',
+	  islframe:false
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E',
+      onRefreshToken: function () {
+        return 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E'
+      }
+    }
+  });
+</script>
+</body>
+
+</html>

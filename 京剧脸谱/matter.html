@@ -1,0 +1,171 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 6px;
+            height: 100%;
+            background: #343a40;
+            z-index: -1;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-content {
+            background: #A79277;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: calc(50% - 60px);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 28px;
+            left: calc(50% - 12px);
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #ff6347;
+            box-shadow: 0 0 0 8px rgba(255, 99, 71, 0.2);
+            z-index: 1;
+        }
+
+        .timeline-item.right {
+            text-align: right;
+        }
+
+        .timeline-item.right .timeline-content {
+            margin-left: auto;
+        }
+
+        .timeline-item.right::before {
+            left: auto;
+            right: calc(50% - 12px);
+        }
+        .timeline img{
+            width: 450px;
+            height: 160px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="bigbox">
+        <div id="banner">
+            <img src="images/banner图.png" alt="">
+        </div>
+
+        <div id="nav">
+            <ul>
+                <li>
+                    <a href="./index.html">首页</a>
+                </li>
+                <li>
+                    <a href="./matter.html" class="active">历史沿革</a>
+                </li>
+                <li>
+                    <a href="./material.html">分类</a>
+                </li>
+                <li>
+                    <a href="./zhizuo.html">制作流程</a>
+                </li>
+                <li>
+                    <a href="./tedian.html">脸谱特点</a>
+                </li>
+                <li>
+                    <a href="./photo.html">脸谱色彩</a>
+                </li>
+                <li>
+                    <a href="./movies.html">相关视频</a>
+                </li>
+                <li>
+                    <a href="./msg.html">留言评价</a>
+                </li>
+            </ul>
+        </div>
+        <div id="jianjie">
+            <h4>起源</h4>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <img src="./images/ban1.png" style="float: right;" alt="">
+                    <div class="timeline-content">
+                        <h3>起源初探</h3>
+                        <p>京剧脸谱源自古代戏曲化妆，唐代乐舞面具与参军戏涂面为其雏形。这些化妆形式色彩鲜明，图案简单，为后来京剧脸谱的诞生提供了基础。它们不仅丰富了舞台形象，还传达了角色的性格和身份，为京剧脸谱的演变奠定了重要基础。
+                        </p>
+                        
+                    </div>
+                </div>
+                <img src="./images/ban2.png" style="float: left;" alt="">
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>宋元发展</h3>
+                        <p>宋元时期，戏曲艺术蓬勃发展，杂剧和南戏的兴起推动了演员面部化妆的多样化。这一时期，化妆技术更加精细，色彩和图案更加丰富，为京剧脸谱的形成提供了重要的艺术营养，为其后来成为京剧表演的重要元素奠定了基础。
+                        </p>
+                      
+                    </div>
+                </div>
+                <img src="./images/ban3.png" style="float: right;" alt="">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>明清成熟</h3>
+                        <p>明清两代，徽班和汉调的融合与发展促进了京剧脸谱的成熟。这一时期，脸谱艺术逐渐形成了独特的风格，色彩丰富、图案精美，能够准确地表现角色的性格和身份。京剧脸谱成为京剧表演的重要组成部分，深受观众喜爱。
+                        </p>
+                       
+                    </div>
+                </div>
+                <img src="./images/ban4.png" style="float: left;" alt="">
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>现代传承</h3>
+                        <p>进入现代，京剧脸谱作为中国传统文化的瑰宝，得到了广泛的传承与发展。它不仅在京剧表演中发挥着重要作用，还成为中国传统艺术的重要组成部分。京剧脸谱以其独特的艺术魅力，深受国内外观众的喜爱和赞赏。
+                        </p>
+                     
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            版权©京剧脸谱
+        </footer>
+    </div>
+	<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7716056058188021803',
+	  islframe:false
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E',
+      onRefreshToken: function () {
+        return 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E'
+      }
+    }
+  });
+</script>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title></title>
+	<link rel="stylesheet" href="./css/style.css">
+	<style>
+		#jianjie {
+			height: 900px;
+		}
+
+		.step-content {
+			width: 800px;
+			margin: auto;
+			background: rgba(128, 127, 127, 0.2);
+			padding: 20px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+			border-radius: 10px;
+			margin-top: 30px;
+			height: 120px;
+		}
+
+		.step-content img {
+			width: 200px;
+			float: left;
+			height: 120px;
+			margin-right: 30px;
+			border-radius: 10px;
+		}
+
+		.step-content h2 {
+			margin-top: 0;
+			font-size: 1.2em;
+		}
+
+		.step-content p {
+			margin: 10px 0;
+			font-size: 1em;
+			color: white;
+			font-size: 14px;
+			line-height: 30px;
+		}
+	</style>
+</head>
+
+<body>
+	<div id="bigbox">
+		<div id="banner">
+			<img src="images/banner图.png"alt="">
+		</div>
+
+		<div id="nav">
+            <ul>
+                <li>
+                    <a href="./index.html">首页</a>
+                </li>
+                <li>
+                    <a href="./matter.html">历史沿革</a>
+                </li>
+                <li>
+                    <a href="./material.html">分类</a>
+                </li>
+                <li>
+                    <a href="./zhizuo.html" class="active">制作流程</a>
+                </li>
+                <li>
+                    <a href="./tedian.html">脸谱特点</a>
+                </li>
+                <li>
+                    <a href="./photo.html">脸谱色彩</a>
+                </li>
+                <li>
+                    <a href="./movies.html">相关视频</a>
+                </li>
+                <li>
+                    <a href="./msg.html">留言评价</a>
+                </li>
+            </ul>
+        </div>
+		<div id="jianjie">
+			<h4>制作方法</h4>
+			<div class="container">
+
+				<div class="step-content ">
+					<img src="./images/z1.png" alt="设计图案">
+					<h2>第一步：设计图案</h2>
+					<p>在纸上或者数字平台设计京剧脸谱图案。先熟悉脸谱色彩象征含义：红色代表忠义，黑色代表刚正，白色代表狡诈，蓝、绿色多用于骁勇的草莽豪杰。规划好额头、眉眼、鼻窝、嘴部的纹样布局，做到线条流畅舒展，色块对比鲜明，遵循传统脸谱的造型规律，依靠纹样和色彩凸显角色独有的性格特征，反复调整细节，完成脸谱设计定稿。</p>
+				</div>
+				<div class="step-content">
+					<img src="./images/z2.png" alt="选择材料">
+					<h2>第二步：选择材料</h2>
+					<p>挑选适合脸谱制作的基底材料，可选厚卡纸、塑料板、空白脸谱石膏坯等，同时准备剪刀、勾线笔、丙烯颜料等配套工具。优先挑选质地平整、易于上色与塑形的材料，厚卡纸操作门槛低，适合手工练习，兼顾方便裁剪、上色显色效果好的优点。</p>
+				</div>
+
+				<div class="step-content">
+					<img src="./images/z3.png" alt="裁剪材料">
+					<h2>第三步：裁剪材料</h2>
+					<p>把定稿图案拓印到材料表面，沿着轮廓细心裁剪，仔细修剪掉边缘毛刺，保证脸谱外形平整规整。裁剪结束后清理多余碎屑，检查整体轮廓，修整凹凸不齐的位置，完成坯体预处理，为下一步上色做好充分准备。</p>
+				</div>
+				<div class="step-content ">
+					<img src="./images/z4.png" alt="上色">
+					<h2>第四步：上色</h2>
+					<p>对照设计稿分区依次上色，先平铺大面积底色，待底色完全干透之后，再勾勒眉眼、装饰花纹，保证色块分界干净清晰，把握画面层次感。绘制完成，等颜料彻底晾干，还可以薄刷一层保护清漆，避免颜料磨损掉色，让脸谱色彩鲜亮持久。</p>
+				</div>
+
+			</div>
+		</div>
+		<footer>
+            版权©京剧脸谱
+        </footer>
+	</div>
+	<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7716056058188021803',
+	  islframe:false
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E',
+      onRefreshToken: function () {
+        return 'pat_mTNnrchAHHemwHMXHTHlb7843kIWabDJpBYJJiZNuznYOM3eTcJjsw2Lh5CSBF7E'
+      }
+    }
+  });
+</script>
+</body>
+
+</html>

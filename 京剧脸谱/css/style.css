@@ -1,0 +1,239 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    font-family: 'songti';
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+body{
+    background: url(../images/bg1.jpg);
+    background-size: cover;
+	background-attachment: fixed;
+}
+.header{
+    display: none;
+}
+#bigbox {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+#banner {
+    font-size: 0px;
+}
+
+#banner img {
+    width: 100%;
+	height: 330px;
+}
+#nav ul li {
+    margin: 20px 0px;
+	float: left;
+    width: 125px;
+    text-align: center;
+    background-color: #5D3921;
+}
+
+#nav ul li a {
+    
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    line-height: 36px;
+    font-size: 14px;
+}
+
+#nav ul li a:hover {
+    background-color: #fff;
+    color: #371917;
+}
+
+#jianjie {
+    width: 1000px;
+    background-color: #5D3921;
+    margin-top: 70px;
+    box-sizing: border-box;
+    padding: 30px;
+}
+
+h4 {
+    border-left: 10px solid #9C0A00;
+    padding-left: 10px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.people {
+    margin-bottom: 20px;
+}
+
+.people img {
+    float: left;
+    width: 160px;
+}
+
+.people p {
+    font-size: 14px;
+    text-indent: 2rem;
+    line-height: 28px;
+    color: #A79277;
+    margin-top: 30px;
+}
+
+.img_list {
+    text-align: center;
+    margin-top: 20px;
+    height: 550px;
+}
+
+.img_list li {
+    width: 31%;
+    margin: 1%;
+    float: left;
+}
+
+.img_list li img {
+    width: 100%;
+	height: 250px;
+}
+
+footer {
+    width: 100%;
+    line-height: 40px;
+    font-size: 14px;
+    text-align: center;
+    background-color: #5D3921;
+    color: #fff;
+    margin-top: 20px;
+}
+
+
+
+#photo ul {
+    font-size: 0px;
+    text-align: center;
+    margin-top: 20px;
+    height: 900px;
+}
+
+#photo ul li {
+    font-size: 12px;
+    width: 29%;
+    float: left;
+    margin: 0px 2%;
+    margin-bottom: 10px;
+    overflow: hidden;
+    height: 300px;
+    color: #A79277;
+}
+
+#photo ul li img {
+    width: 100%;
+    height: 250px;
+    border-radius: 30px;
+}
+#photo ul li img:hover{
+    transition: all 1s ease 0s;
+        transform: scale(1.2);
+    
+}
+#movies video {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.msg_list li {
+    border-bottom: 1px dotted #371917;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+.msg_list_title {
+    position: relative;
+    font-size: 14px;
+    line-height: 30px;
+    width: 100%;
+}
+
+.msg_list_title span:first-child {
+    color: #9C0A00;
+    font-weight: bolder;
+}
+
+.msg_list_title span:nth-child(2) {
+    color: #AAAAB2;
+    margin-left: 10px;
+}
+
+.msg_list_title span:last-child {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    color: #371917;
+}
+
+.msg_list p {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.biaodan {
+    width: 100%;
+    font-size: 0px;
+    margin-top: 20px;
+    color: white;
+}
+
+.biaodan input {
+    width: 340px;
+    height: 28px;
+    border: 1px solid #371917;
+    box-sizing: border-box;
+    padding: 0px 10px;
+}
+
+.biaodan input:nth-child(2) {
+    margin-left: 16px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid #371917;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.biaodan button {
+    width: 220px;
+    line-height: 28px;
+    border: 0px;
+    background-color: #371917;
+    color: #fff;
+    margin-top: 20px;
+}
+h5{
+    color: #c4b29b;
+}
+#nav a.active {
+  background: #ffffff;
+  color: #000000 !important;
+}
+
+#nav a:hover,
+#nav a:focus {
+  background: #ffffff;
+  color: #000000;
+}
+.jingju-title{
+  font-size: 36px;
+  color: #b22222;
+  opacity: 0;
+  animation: brushIn 1.2s forwards;
+}
+@keyframes brushIn{
+  0%{opacity: 0; transform: translateX(-30px);}
+  100%{opacity: 1; transform: translateX(0);}
+}
